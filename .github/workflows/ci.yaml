@@ -21,6 +21,7 @@ jobs:
           - npm
           - nuget
           - pypi
+          - rubygems
           - vscode
         include:
           # VSCode has only a handful of OSV rules, so require just the
